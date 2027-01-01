@@ -1,0 +1,23 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+use Infrangible\CatalogProductQtyHyva\Block\UnitPrice;
+use Magento\Framework\Escaper;
+
+/** @var UnitPrice $block */
+/** @var Escaper $escaper */
+
+$config = $block->getConfigJson();
+$scriptUrl = $block->getViewFileUrl('Infrangible_CatalogProductQtyHyva::js/qty.js');
+?>
+<?php if ($config !== ''): ?>
+    <script src="<?= $escaper->escapeUrl($scriptUrl) ?>"
+        data-catalog-product-qty="<?= $escaper->escapeHtmlAttr($config) ?>"></script>
+<?php endif; ?>

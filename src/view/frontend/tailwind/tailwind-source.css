@@ -1,0 +1,22 @@
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+.catalog-product-qty-unit-price {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.catalog-product-qty-hint {
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-top: 0.25rem;
+    white-space: nowrap;
+}
+
+.catalog-product-qty-hint:empty {
+    display: none;
+}
